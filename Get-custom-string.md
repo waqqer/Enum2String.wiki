@@ -81,7 +81,7 @@ enum Color
 The `TryGetString(out string value)` method returns `true` if the enum member has the `StringValue` attribute assigned, and `false` if it does not. In the value parameter, either the `StringValue` or the `DefaultStringValue` is assigned.
 
 ```cs
-Color.White.TryGetString(out string WhiteValue); //Output: true | WhiteValue = "White color"
-Color.Black.TryGetString(out string WhiteValue); //Output: true | WhiteValue = ""
-Color.Blue.TryGetString(out string WhiteValue); //Output: false| WhiteValue = "Blue"
+Color.White.TryGetString(out string WhiteValue); //Output: true  | WhiteValue = "White color"
+Color.Black.TryGetString(out string BlackValue); //Output: true  | BlackValue = ""
+Color.Blue.TryGetString(out string BlueValue);   //Output: false | BlueValue = "Blue"
 ```
