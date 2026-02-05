@@ -6,8 +6,8 @@ string GetString()
 Return enum `string` value or `Default value` if they exists, <br>
 if `Default value` not setted return enum value name
 
-Enum string value setting by `StringValueAttribute` <br>
-Default enum string value setting by `DefaultStringValueAttribute`
+Enum string value setting by [`StringValueAttribute`](https://github.com/waqqer/Enum2String/wiki/String-representation#stringvalue) <br>
+Default enum string value setting by [`DefaultStringValueAttribute`](https://github.com/waqqer/Enum2String/wiki/String-representation#defaultstringvalue)
 
 Code:
 
@@ -58,7 +58,7 @@ bool HasCustomString()
 // or
 bool HasString()
 ```
-If enum value has string representation settled by `StringValueAttribute` <br>
+If enum value has string representation settled by [`StringValueAttribute`](https://github.com/waqqer/Enum2String/wiki/String-representation#stringvalue) <br>
 then they return `true`, else `false`
 
 Code:
@@ -94,7 +94,7 @@ bool TryGetString(out string out_value)
 ```
 Combines the functionality of `HasString()` and `GetString()`
 
-1. If enum value has string representation settled by `StringValueAttribute` <br>
+1. If enum value has string representation settled by [`StringValueAttribute`](https://github.com/waqqer/Enum2String/wiki/String-representation#stringvalue) <br>
 then they return `true`, else `false`
 
 2. If enum value has string representation then `out_value` will be set to <br>
