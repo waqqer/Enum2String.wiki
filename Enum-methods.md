@@ -92,7 +92,7 @@ it doesn't matter which one you use.
 ```cs
 bool TryGetString(out string out_value)
 ```
-Combines the functionality of `HasString()` and `GetString()`
+Combines the functionality of [`HasString()`](https://github.com/waqqer/Enum2String/wiki/Enum-methods#hascustomstring--hasstring) and [`GetString()`](https://github.com/waqqer/Enum2String/wiki/Enum-methods#getstring)
 
 1. If enum value has string representation settled by [`StringValueAttribute`](https://github.com/waqqer/Enum2String/wiki/String-representation#stringvalue) <br>
 then they return `true`, else `false`
