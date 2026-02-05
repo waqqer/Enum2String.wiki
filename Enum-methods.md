@@ -1,7 +1,7 @@
 ## GetString()
 
 ```cs
-string GetString();
+string GetString()
 ```
 Return enum `string` value or `Default value` if they exists, <br>
 if `Default value` not setted return enum value name
@@ -54,8 +54,9 @@ string val2_str = val_witout_string.GetString(); /* val_str now is "EnumRawValue
 ## HasCustomString() / HasString()
 
 ```cs
-bool HasCustomString(); // or
-bool HasString();
+bool HasCustomString()
+// or
+bool HasString()
 ```
 If enum value has string representation settled by `StringValueAttribute` <br>
 then they return `true`, else `false`
@@ -89,7 +90,7 @@ it doesn't matter which one you use.
 ## TryGetString()
 
 ```cs
-bool TryGetString(out string out_value);
+bool TryGetString(out string out_value)
 ```
 Combines the functionality of `HasString()` and `GetString()`
 
